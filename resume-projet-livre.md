@@ -1,0 +1,35 @@
+# Notre projet de livre — notes pour continuer
+
+## Le récit principal
+
+L’histoire se déroule entre **Salé et Rabat**, dans le quotidien des trajets en tramway. Notre héroïne, une femme dans la quarantaine et fille aînée de sa famille, croise des femmes qui portent chacune leur propre histoire.
+
+En les écoutant, elle reconnaît peu à peu des fragments d’elle-même. Certaines histoires la réveillent, d’autres l’aident à avancer ou lui apportent du réconfort. À travers ces rencontres, elle cherche à mieux se comprendre et à reprendre sa vie en main. Elle pourrait rêver de devenir psychologue, mais nous ne savons pas encore si elle réalisera ce rêve : nous gardons cette question ouverte.
+
+L’inspiration des étudiants qu’elle voit dans le tram est essentielle : leurs livres ouverts, leurs discussions et leurs sacs d’université réveillent en elle le désir d’étudier. Elle peut d’abord les observer et les imiter un peu, avant de trouver sa propre manière d’avancer. Cette étincelle peut naître alors qu’elle est déjà dans la quarantaine : leur présence peut réveiller un rêve à tout âge.
+
+## Notre héroïne
+
+Elle a de beaux yeux noisette et un visage rond. Ses cils épais donnent à son regard une allure dure et sévère, tandis que sa voix est fine et calme. Ses cheveux châtain clair, aux reflets de miel, évoquent le sable des plages.
+
+Elle est attentive et aime plaisanter avec les autres. Elle se demande si elle tient ce caractère de son père, dont elle était très proche. Nous reviendrons à elle de temps en temps pour découvrir d’autres aspects de sa vie et de sa personnalité, sans tout décider à l’avance.
+
+## Les femmes dans le tram
+
+Nous allons créer les passagères avec de petits détails : leurs vêtements, leur âge approximatif, leur état d’âme, leurs gestes, leurs habitudes, leur trajet et ce que l’héroïne apprend d’elles peu à peu.
+
+Premières observations possibles : certaines femmes ont des cernes et s’assoupissent dans le tram ; d’autres accompagnent un proche malade vers un hôpital, comme le CHU ou Moulay Youssef. L’héroïne les remarque sans connaître tout de suite leurs histoires. Ces détails doivent rester humains et justes : on ne suppose pas leur histoire avant de la découvrir.
+
+Note pour plus tard : évoquer, à travers l’expérience d’un personnage précis, le voile, le regard des autres et le sentiment de pudeur ou d’intimité. Ne pas attribuer une seule raison à toutes les femmes. On pourra aussi noter des détails d’apparence comme les cheveux blancs, visibles ou couverts, selon le personnage.
+
+## Une histoire dans l’histoire
+
+Le fil principal suit notre héroïne. De temps en temps, une femme rencontrée dans le tram partagera une partie de son histoire. Ces récits intérieurs pourront faire écho à ce que vit l’héroïne, sans être de simples leçons destinées à la faire évoluer.
+
+On pourra aussi glisser quelques souvenirs ou détails liés à Salé et aux stations du tram. Cela restera un récit vivant, pas un cours d’histoire ni un guide touristique.
+
+## Le cœur du livre
+
+> **En écoutant les histoires des autres, une femme apprend à mieux comprendre la sienne et trouve peu à peu la force de changer sa vie.**
+
+Ces notes sont un point de départ, pas des décisions définitives. Nous avancerons doucement, idée après idée, et continuerons demain.
