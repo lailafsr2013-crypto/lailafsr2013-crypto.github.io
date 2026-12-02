@@ -18,7 +18,7 @@ Elle a de beaux yeux noisette et un visage rond. Ses cils épais donnent à son 
 
 Elle est attentive et aime plaisanter avec les autres. Elle se demande si elle tient ce caractère de son père, dont elle était très proche. Nous reviendrons à elle de temps en temps pour découvrir d’autres aspects de sa vie et de sa personnalité, sans tout décider à l’avance.
 
-C’est aussi une femme combative et syndicaliste. Elle supporte mal la soumission et l’indifférence face aux droits : elle respecte les règles et la hiérarchie quand le respect est mutuel, mais refuse l’obéissance aveugle. Certaines personnes la trouvent difficile, voire révoltante. Cette réputation peut créer un décalage intéressant entre ce qu’elle défend et la façon dont les autres la jugent.
+C’est aussi une femme combative et syndicaliste. Elle supporte mal la soumission et l’indifférence face aux droits : elle respecte les règles et la hiérarchie quand le respect est mutuel, mais refuse l’obéissance aveugle. Elle ne cherche pas l’agressivité ; elle croit à la communication et pense qu’un problème peut être exposé clairement, puis entendu. Certaines personnes peuvent pourtant mal interpréter sa fermeté et la trouver difficile, voire révoltante. Ce décalage entre son intention et le regard des autres est important pour son personnage.
 
 ### Anecdote vraie : le transport du personnel
 
