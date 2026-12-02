@@ -10,6 +10,14 @@ L’inspiration des étudiants qu’elle voit dans le tram est essentielle : leu
 
 Son inscription en psychologie ne se fait pas sans hésitation. Elle cherche à comprendre ce que recouvrent les sciences humaines et compare notamment la sociologie, la philosophie et la psychologie. Les phénomènes sociaux l’intéressent, mais ce qui l’attire le plus est l’individu : son monde intérieur, ses émotions et son parcours singulier. Son choix se construit en cherchant sa voie, pas en suivant une mode.
 
+### Anecdote vraie : la demande d’inscription
+
+Sa demande d’inscription en psychologie est refusée, sans explication claire pour elle. « Est-ce à cause de mon âge ? Parce que je suis fonctionnaire ? Qui décide ? » Elle cherche des réponses auprès du doyen et du vice-doyen, mais on lui indique qu’elle doit passer par un tronc commun de philosophie, puis demander un changement de filière. Elle voit pourtant des étudiants admis avec des notes ou des résultats en langues qui lui semblent moins solides que les siens ; cette comparaison nourrit son incompréhension, sans lui apporter de réponse sur les critères de sélection.
+
+La sélection en psychologie se déroule en plusieurs étapes. Elle revient chaque jour demander quelle démarche entreprendre. Elle finit par se dire qu’elle doit établir un contact avec la personne chargée de ces dossiers : c’est, à ce moment-là, la seule piste concrète qu’elle voit.
+
+Récit rapporté par l’autrice : garder l’incertitude et les questions telles qu’elle les a vécues. Ne pas affirmer que l’âge ou son statut de fonctionnaire ont causé le refus, puisqu’elle n’en a pas reçu la raison.
+
 Elle a son baccalauréat ; nous sautons la préparation de cet examen dans le récit.
 
 Avant d’envisager des études, elle ne distinguait pas clairement la sociologie de la psychologie. Elle avait lu quelques articles de sciences humaines et découvert des penseurs comme Pierre Bourdieu, avec l’impression que ces lectures pouvaient l’aider à se comprendre. Pourtant, tout lui paraissait encore superficiel et confus : elle reconnaissait des idées, sans encore savoir comment elles éclairaient sa propre vie. Les étudiants du tram éveillent en elle le désir d’aller au-delà de ces lectures éparses et d’apprendre vraiment.
