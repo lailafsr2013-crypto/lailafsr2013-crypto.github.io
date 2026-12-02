@@ -18,6 +18,8 @@ Elle a de beaux yeux noisette et un visage rond. Ses cils épais donnent à son 
 
 Elle est attentive et aime plaisanter avec les autres. Elle se demande si elle tient ce caractère de son père, dont elle était très proche. Nous reviendrons à elle de temps en temps pour découvrir d’autres aspects de sa vie et de sa personnalité, sans tout décider à l’avance.
 
+C’est aussi une femme combative et syndicaliste. Elle supporte mal la soumission et l’indifférence face aux droits : elle respecte les règles et la hiérarchie quand le respect est mutuel, mais refuse l’obéissance aveugle. Certaines personnes la trouvent difficile, voire révoltante. Cette réputation peut créer un décalage intéressant entre ce qu’elle défend et la façon dont les autres la jugent.
+
 ## Les femmes dans le tram
 
 Nous allons créer les passagères avec de petits détails : leurs vêtements, leur âge approximatif, leur état d’âme, leurs gestes, leurs habitudes, leur trajet et ce que l’héroïne apprend d’elles peu à peu.
