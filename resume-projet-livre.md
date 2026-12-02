@@ -54,7 +54,7 @@ Note pour plus tard : évoquer, à travers l’expérience d’un personnage pr�
 
 ## Forme hybride et histoires imbriquées
 
-Le récit principal suit l’héroïne. À certains moments, une passagère raconte une partie de sa vie : une histoire dans l’histoire, qui peut faire écho à celle de l’héroïne sans lui donner une morale toute faite. Des scènes de trajet peuvent alterner avec des portraits, des souvenirs, des notes brèves et des réflexions.
+Le récit principal suit l’héroïne. Le tramway au présent sert de fil conducteur : un détail du trajet, une rencontre ou une scène peut faire remonter un souvenir de sa vie. Ces retours en arrière doivent naître naturellement du présent, sans que chaque trajet mène forcément au passé. À certains moments, une passagère raconte une partie de sa vie : une histoire dans l’histoire, qui peut faire écho à celle de l’héroïne sans lui donner une morale toute faite. Des scènes de trajet peuvent alterner avec des portraits, des souvenirs, des notes brèves et des réflexions.
 
 Les détails historiques ou les souvenirs de Salé et des stations peuvent enrichir le décor, mais resteront au service des personnages et de l’histoire — pas de cours d’histoire ni de guide touristique.
 
