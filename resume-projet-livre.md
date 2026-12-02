@@ -8,6 +8,8 @@ En les écoutant, elle reconnaît peu à peu des fragments d’elle-même. Certa
 
 L’inspiration des étudiants qu’elle voit dans le tram est essentielle : leurs livres ouverts, leurs discussions et leurs sacs d’université réveillent en elle le désir d’étudier. Elle peut d’abord les observer et les imiter un peu, avant de trouver sa propre manière d’avancer. Cette étincelle peut naître alors qu’elle est déjà dans la quarantaine : leur présence peut réveiller un rêve à tout âge.
 
+Son inscription en psychologie ne se fait pas sans hésitation. Elle cherche à comprendre ce que recouvrent les sciences humaines et compare notamment la sociologie, la philosophie et la psychologie. Les phénomènes sociaux l’intéressent, mais ce qui l’attire le plus est l’individu : son monde intérieur, ses émotions et son parcours singulier. Son choix se construit en cherchant sa voie, pas en suivant une mode.
+
 Elle a son baccalauréat ; nous sautons la préparation de cet examen dans le récit.
 
 Avant d’envisager des études, elle ne distinguait pas clairement la sociologie de la psychologie. Elle avait lu quelques articles de sciences humaines et découvert des penseurs comme Pierre Bourdieu, avec l’impression que ces lectures pouvaient l’aider à se comprendre. Pourtant, tout lui paraissait encore superficiel et confus : elle reconnaissait des idées, sans encore savoir comment elles éclairaient sa propre vie. Les étudiants du tram éveillent en elle le désir d’aller au-delà de ces lectures éparses et d’apprendre vraiment.
