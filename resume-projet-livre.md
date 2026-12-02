@@ -8,6 +8,8 @@ En les écoutant, elle reconnaît peu à peu des fragments d’elle-même. Certa
 
 L’inspiration des étudiants qu’elle voit dans le tram est essentielle : leurs livres ouverts, leurs discussions et leurs sacs d’université réveillent en elle le désir d’étudier. Elle peut d’abord les observer et les imiter un peu, avant de trouver sa propre manière d’avancer. Cette étincelle peut naître alors qu’elle est déjà dans la quarantaine : leur présence peut réveiller un rêve à tout âge.
 
+Pour entreprendre des études universitaires, elle doit avoir son baccalauréat. Il reste à décider si elle l’a déjà obtenu ou si elle doit le préparer dans le récit.
+
 ## Notre héroïne
 
 Elle a de beaux yeux noisette et un visage rond. Ses cils épais donnent à son regard une allure dure et sévère, tandis que sa voix est fine et calme. Ses cheveux châtain clair, aux reflets de miel, évoquent le sable des plages.
