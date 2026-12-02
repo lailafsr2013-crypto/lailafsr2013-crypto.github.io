@@ -14,9 +14,9 @@ Son inscription en psychologie ne se fait pas sans hésitation. Elle cherche à 
 
 Sa demande d’inscription en psychologie est refusée, sans explication claire pour elle. « Est-ce à cause de mon âge ? Parce que je suis fonctionnaire ? Qui décide ? » Elle cherche des réponses auprès du doyen et du vice-doyen, mais on lui indique qu’elle doit passer par un tronc commun de philosophie, puis demander un changement de filière. Elle voit pourtant des étudiants admis avec des notes ou des résultats en langues qui lui semblent moins solides que les siens ; cette comparaison nourrit son incompréhension, sans lui apporter de réponse sur les critères de sélection.
 
-La sélection en psychologie se déroule en plusieurs étapes. Elle revient chaque jour demander quelle démarche entreprendre. Elle finit par se dire qu’elle doit établir un contact avec la personne chargée de ces dossiers : c’est, à ce moment-là, la seule piste concrète qu’elle voit.
+La sélection en psychologie se déroule en plusieurs étapes. Elle revient chaque jour demander quelle démarche entreprendre. Elle finit par se dire qu’elle doit établir un contact avec la personne chargée de ces dossiers : c’est, à ce moment-là, la seule piste concrète qu’elle voit. Peu à peu, elle noue avec cette personne une amitié : elles mangent parfois au restaurant, discutent, et elle lui achète de petites choses.
 
-Récit rapporté par l’autrice : garder l’incertitude et les questions telles qu’elle les a vécues. Ne pas affirmer que l’âge ou son statut de fonctionnaire ont causé le refus, puisqu’elle n’en a pas reçu la raison.
+L’héroïne estime qu’elle avait le droit d’être sélectionnée : elle avait obtenu une mention au baccalauréat et de bonnes notes en langues étrangères. Ce sentiment nourrit son incompréhension face au refus, dont elle n’a pas reçu d’explication. Récit rapporté par l’autrice : garder son point de vue et les faits qu’elle donne, sans affirmer que l’âge ou son statut de fonctionnaire ont causé le refus, puisqu’elle n’en a pas reçu la raison.
 
 Elle a son baccalauréat ; nous sautons la préparation de cet examen dans le récit.
 
