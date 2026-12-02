@@ -20,6 +20,12 @@ Elle est attentive et aime plaisanter avec les autres. Elle se demande si elle t
 
 C’est aussi une femme combative et syndicaliste. Elle supporte mal la soumission et l’indifférence face aux droits : elle respecte les règles et la hiérarchie quand le respect est mutuel, mais refuse l’obéissance aveugle. Certaines personnes la trouvent difficile, voire révoltante. Cette réputation peut créer un décalage intéressant entre ce qu’elle défend et la façon dont les autres la jugent.
 
+### Anecdote vraie : le transport du personnel
+
+À la fin de l’année, le bus du personnel n’avait plus de carburant. À cette époque, le tramway n’existait pas encore et le siège du travail de l’héroïne était à Agdal ; rentrer à Salé était difficile. Elle proposa aux bénéficiaires du transport d’attendre le sous-directeur pour lui exposer le problème. Plusieurs refusèrent, mais une minorité resta avec elle. Malgré l’heure tardive, elle attendit son arrivée. D’abord surpris de les trouver là, le sous-directeur les écouta avec attention et bienveillance. Il régla le problème de carburant sur-le-champ et promit l’achat de véhicules neufs pour le personnel.
+
+Cette scène est rapportée comme vraie par l’autrice. Dans le livre, préserver les faits et le point de vue vécu ; ne pas ajouter de pensées ou de dialogues non confirmés comme s’ils étaient réels.
+
 ## Les femmes dans le tram
 
 Nous allons créer les passagères avec de petits détails : leurs vêtements, leur âge approximatif, leur état d’âme, leurs gestes, leurs habitudes, leur trajet et ce que l’héroïne apprend d’elles peu à peu.
