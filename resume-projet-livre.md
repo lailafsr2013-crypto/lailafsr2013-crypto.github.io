@@ -71,3 +71,15 @@ Les détails historiques ou les souvenirs de Salé et des stations peuvent enric
 - Les passagères récurrentes, leurs histoires et leurs liens avec l’héroïne.
 - La structure des chapitres, les stations importantes et le titre du livre.
 - Jusqu’où le récit reprend le vécu réel et où commence la fiction.
+
+## Premier fragment narratif — brouillon
+
+Dans le tram, les jeunes montaient avec leurs sacs à dos et leurs écouteurs. Certains s’asseyaient face à moi ; d’autres restaient sur les bancs de la station. Je les voyais monter à Stade — qui s’appelait autrefois Joulane — puis à la station de la Bibliothèque nationale. Leur présence apportait quelque chose de vivant : de la jeunesse, de la fraîcheur, du mouvement.
+
+Je les regardais et, sans même m’en rendre compte, je me projetais dans leur monde. Je les imaginais en train d’apprendre, d’avancer vers la réussite. Moi, j’étais lassée de mes dossiers et de journées de travail qui se répétaient. Pourtant, j’aimais bosser. Certains collègues me trouvaient dynamique et capable, et l’administration commençait à me proposer des postes à responsabilité. Mais je ne me sentais pas encore digne de les occuper.
+
+Cette hésitation se mêlait à une autre expérience. Quand mon nom ne figurait pas sur les listes de certaines formations destinées aux cadres supérieurs, je demandais quels étaient les critères de sélection. Je voulais comprendre et défendre ma place. Mais au début des formations, lorsque les participants annonçaient leurs diplômes — « bac + 4 », « bac + 5 », « bac + 7 » — je me sentais toute petite. À cette époque, j’étais technicienne et je n’avais pas encore le bac. Je réclamais ma place, mais je doutais aussi d’être à la hauteur.
+
+Peut-être que les étudiants du tram ont réveillé ce désir que je n’arrivais pas encore à nommer. Leur présence me faisait imaginer une autre façon d’apprendre et d’avancer. Plus tard, j’ai obtenu mon bac, avec une mention et de bonnes notes en langues étrangères, pour entrer à la faculté. Mais, au début, je ne savais pas encore quelle voie choisir. Je cherchais ce qui me correspondait parmi les sciences humaines, entre sociologie, philosophie et psychologie.
+
+*Brouillon à retravailler : la formulation et l’ordre des souvenirs pourront évoluer au fil de notre travail.*
