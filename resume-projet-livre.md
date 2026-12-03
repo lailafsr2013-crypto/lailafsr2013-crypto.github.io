@@ -28,6 +28,8 @@ Avant son inscription, elle ne distinguait pas clairement la sociologie de la ps
 
 La présence des étudiants dans le tram est essentielle : leurs livres ouverts, leurs discussions et leurs sacs d’université réveillent son désir d’étudier. Elle les observe, peut-être les imite d’abord, puis cherche sa propre voie. Cette inspiration peut surgir dans la quarantaine. Son rêve pourrait être de devenir psychologue, mais son avenir professionnel reste à décider.
 
+Quand elle se trouve avec ce groupe d’étudiants — dans le tram, parfois face à eux sur les bancs ou en station — elle se laisse emporter en imagination vers l’apprentissage et la réussite. Leur jeunesse, leur fraîcheur et leur mouvement contrastent avec son quotidien professionnel : lassée de ses dossiers et d’un rythme de travail qu’elle ressent comme dépassé et répétitif, elle trouve dans leur présence un nouvel élan. Son estime d’elle-même peut toutefois rester fragile.
+
 L’administration commence à lui proposer des postes à responsabilité. Elle-même ne se sent pas encore digne de ces responsabilités et se tourne vers les études académiques. Certains collègues la trouvent dynamique et capable ; elle aime bosser. Il faut préserver cette nuance : son hésitation concerne le fait de se sentir prête à assumer ces responsabilités, non sa capacité de travailler ni son goût du travail.
 
 ### Le parcours d’inscription — vécu rapporté
