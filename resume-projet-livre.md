@@ -28,6 +28,8 @@ Avant son inscription, elle ne distinguait pas clairement la sociologie de la ps
 
 La présence des étudiants dans le tram est essentielle : leurs livres ouverts, leurs discussions et leurs sacs d’université réveillent son désir d’étudier. Elle les observe, peut-être les imite d’abord, puis cherche sa propre voie. Cette inspiration peut surgir dans la quarantaine. Son rêve pourrait être de devenir psychologue, mais son avenir professionnel reste à décider.
 
+L’administration commence à lui proposer des postes à responsabilité. Elle-même ne se sent pas encore digne de ces responsabilités et se tourne vers les études académiques. Certains collègues la trouvent dynamique et capable ; elle aime bosser. Il faut préserver cette nuance : son hésitation concerne le fait de se sentir prête à assumer ces responsabilités, non sa capacité de travailler ni son goût du travail.
+
 ### Le parcours d’inscription — vécu rapporté
 
 Sa demande d’inscription en psychologie ne fait pas l’objet d’un refus officiel, mais elle se heurte à des réponses et à des démarches qui la bloquent. Elle se demande : « Est-ce à cause de mon âge ? Parce que je suis fonctionnaire ? Qui décide ? » Elle cherche des réponses auprès du doyen et du vice-doyen ; on lui indique de passer par un tronc commun de philosophie, puis de demander un changement de filière.
