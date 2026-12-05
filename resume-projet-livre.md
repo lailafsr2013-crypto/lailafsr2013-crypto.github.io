@@ -62,6 +62,8 @@ Note pour plus tard : évoquer, à travers l’expérience d’un personnage pr�
 
 Le récit principal suit l’héroïne. Le tramway au présent sert de fil conducteur : un détail du trajet, une rencontre ou une scène peut faire remonter un souvenir de sa vie. Ces retours en arrière doivent naître naturellement du présent, sans que chaque trajet mène forcément au passé. À certains moments, une passagère raconte une partie de sa vie : une histoire dans l’histoire, qui peut faire écho à celle de l’héroïne sans lui donner une morale toute faite. Des scènes de trajet peuvent alterner avec des portraits, des souvenirs, des notes brèves et des réflexions.
 
+Le tram réveille aussi chez l’héroïne des pensées, des émotions ou des désirs dont elle n’avait pas conscience auparavant. Elle ne sait pas toujours pourquoi certains détails la touchent ni ce qu’ils font remonter. Le récit peut laisser ces questions ouvertes : elle les découvre peu à peu, sans explication immédiate.
+
 Les détails historiques ou les souvenirs de Salé et des stations peuvent enrichir le décor, mais resteront au service des personnages et de l’histoire — pas de cours d’histoire ni de guide touristique.
 
 ## À décider ensemble plus tard
