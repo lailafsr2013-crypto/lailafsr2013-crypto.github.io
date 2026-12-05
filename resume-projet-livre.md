@@ -68,6 +68,7 @@ Les détails historiques ou les souvenirs de Salé et des stations peuvent enric
 
 ## À décider ensemble plus tard
 
+- Longueur envisagée : environ **100 à 150 pages**, comme objectif souple pour notre récit hybride.
 - Les raisons précises qui ont retardé l’inscription et ce qui s’est finalement passé.
 - Si l’héroïne poursuit ses études et devient psychologue.
 - Les passagères récurrentes, leurs histoires et leurs liens avec l’héroïne.
