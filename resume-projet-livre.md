@@ -91,3 +91,5 @@ Elle voit chez les étudiants une estime d’eux-mêmes qu’elle ne retrouve pa
 Elle perçoit chez les jeunes une liberté qu’elle a du mal à exprimer. Même si elle ne porte pas le voile, leur façon de s’habiller et de bouger lui donne l’impression d’un monde différent du sien. Ce regard décrit son ressenti et ses projections ; il ne prétend pas définir ce que les étudiants sont réellement.
 
 *Piste d’écriture : distinguer ce qu’elle observe concrètement chez eux de ce qu’elle imagine ou ressent à leur vue.*
+
+Dans le tram, elle remarque aussi sur le visage de la plupart des passagers une fatigue qui semble venir d’une journée de travail, de cours à la faculté ou d’autres occupations. Cette observation appartient au regard de l’héroïne ; elle ne sait pas nécessairement ce que chacun a vécu.
