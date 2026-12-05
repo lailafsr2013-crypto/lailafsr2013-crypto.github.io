@@ -95,3 +95,9 @@ Elle perçoit chez les jeunes une liberté qu’elle a du mal à exprimer. Même
 *Piste d’écriture : distinguer ce qu’elle observe concrètement chez eux de ce qu’elle imagine ou ressent à leur vue.*
 
 Dans le tram, elle remarque aussi sur le visage de la plupart des passagers une fatigue qui semble venir d’une journée de travail, de cours à la faculté ou d’autres occupations. Cette observation appartient au regard de l’héroïne ; elle ne sait pas nécessairement ce que chacun a vécu.
+
+### Une observation qui se retourne vers elle
+
+Quand elle voit des étudiantes appeler leur famille pour qu’on les attende à la descente du tram, elle trouve d’abord cela exagéré et se demande si elles sont trop gâtées. Mais elle n’a jamais demandé à quelqu’un de l’accompagner ainsi. Peut-être a-t-elle, au contraire, été celle qui accompagnait ses frères et sœurs ou les plus jeunes de la famille, alors qu’elle était elle-même jeune.
+
+Cette réaction ouvre des questions, sans leur donner de réponse immédiate : a-t-elle appris à ne pas demander de soutien ? A-t-elle eu du mal à créer un lien affectif avec les personnes les plus proches, notamment sa mère ? Le comportement qu’elle juge chez ces jeunes filles pourrait-il lui renvoyer quelque chose de son propre vécu ? Ce sont des pistes d’exploration, pas encore des conclusions sur son histoire.
