@@ -4,7 +4,7 @@ Document évolutif : il rassemble les idées évoquées ensemble. Les éléments
 
 ## Le cœur du projet
 
-Nous imaginons un **livre hybride** : un récit principal mêlé aux histoires de femmes rencontrées, à des souvenirs, des observations et de courts passages de réflexion. Il reste avant tout une histoire, pas un cours de psychologie, un guide touristique ou un exposé historique.
+Nous imaginons un **livre hybride** : un récit principal mêlé aux histoires de femmes rencontrées, à des souvenirs, des observations et de courts passages de réflexion. Il reste avant tout une histoire, pas un cours de psychologie, un guide touristique ou un exposé historique. On pourrait le voir comme une **étude de cas littéraire** : suivre une femme et son parcours pour mieux comprendre ses expériences, sans la diagnostiquer. C’est à la fois une histoire et une enquête sur soi.
 
 Le récit se déroule entre **Salé et Rabat**, autour des trajets en tramway et de la vie quotidienne. En écoutant d’autres femmes, l’héroïne reconnaît peu à peu des fragments d’elle-même. Certaines rencontres déclenchent une réflexion, d’autres l’encouragent ou la réconfortent. Chaque femme garde sa propre histoire et sa propre voix ; elle n’est pas là uniquement pour enseigner une leçon à l’héroïne.
 
@@ -93,6 +93,30 @@ Elle voit chez les étudiants une estime d’eux-mêmes qu’elle ne retrouve pa
 Elle perçoit chez les jeunes une liberté qu’elle a du mal à exprimer. Même si elle ne porte pas le voile, leur façon de s’habiller et de bouger lui donne l’impression d’un monde différent du sien. Ce regard décrit son ressenti et ses projections ; il ne prétend pas définir ce que les étudiants sont réellement.
 
 *Piste d’écriture : distinguer ce qu’elle observe concrètement chez eux de ce qu’elle imagine ou ressent à leur vue.*
+
+## Brouillon hybride — regards dans le tram
+
+### Dans le tram
+
+Dans le tram, les humeurs se croisaient. Certaines étudiantes restaient calmes ; d’autres semblaient agitées. Quelques-unes téléphonaient à leur famille pour qu’on les attende à la descente. D’autres parlaient de ce qu’elles allaient préparer : un examen, peut-être une activité sportive.
+
+Sur beaucoup de visages, je remarquais la fatigue. Une journée de travail, des cours à la faculté, ou autre chose encore — je ne pouvais pas le savoir. Je voyais seulement ces visages marqués par la fin d’une journée.
+
+### Ce que je croyais voir
+
+Quand une fille appelait sa famille pour qu’on vienne l’attendre, je trouvais cela exagéré. Je me disais qu’elles étaient peut-être gâtées. Moi, je n’avais jamais demandé à quelqu’un de m’accompagner.
+
+Aujourd’hui, je me demande si je jugeais vraiment ces filles, ou si leur geste me renvoyait à quelque chose que je ne savais pas nommer. J’avais souvent été celle qui accompagnait mes frères et sœurs, ou les plus jeunes de la famille, malgré mon jeune âge. Peut-être avais-je appris à m’occuper des autres sans penser à demander qu’on s’occupe de moi.
+
+### Une pensée qui reste ouverte
+
+Je voyais chez ces jeunes une estime d’elles-mêmes et une liberté que j’avais du mal à exprimer. Leur façon de s’habiller, de bouger, d’être ensemble me donnait l’impression qu’elles appartenaient à un monde différent du mien. Je ne portais pourtant pas le voile. La différence ne se résumait donc pas à cela ; elle était plus difficile à expliquer.
+
+Je savais que j’étais loin de mes rêves et de mes ambitions. J’avais honte de moi, et je masquais parfois ce sentiment en évitant d’y penser. Je craignais le mépris des autres, ou de ne jamais atteindre le statut social auquel j’aspirais.
+
+Et, tout près de moi, il y avait cette autre difficulté : je n’arrivais pas facilement à tisser des liens affectifs avec les personnes les plus proches de moi, notamment ma mère. Je ne savais pas encore pourquoi. Le tram ne me donnait pas de réponse. Mais, au milieu de ces étudiantes qui appelaient leur famille, la question revenait jusqu’à moi.
+
+*Brouillon à retravailler : scène et réflexion s’entrelacent ; les formulations et les liens pourront évoluer.*
 
 Dans le tram, elle remarque aussi sur le visage de la plupart des passagers une fatigue qui semble venir d’une journée de travail, de cours à la faculté ou d’autres occupations. Cette observation appartient au regard de l’héroïne ; elle ne sait pas nécessairement ce que chacun a vécu.
 
