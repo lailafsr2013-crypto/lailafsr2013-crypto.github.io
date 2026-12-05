@@ -83,3 +83,11 @@ Cette hésitation se mêlait à une autre expérience. Quand mon nom ne figurait
 Peut-être que les étudiants du tram ont réveillé ce désir que je n’arrivais pas encore à nommer. Leur présence me faisait imaginer une autre façon d’apprendre et d’avancer. Plus tard, j’ai obtenu mon bac, avec une mention et de bonnes notes en langues étrangères, pour entrer à la faculté. Mais, au début, je ne savais pas encore quelle voie choisir. Je cherchais ce qui me correspondait parmi les sciences humaines, entre sociologie, philosophie et psychologie.
 
 *Brouillon à retravailler : la formulation et l’ordre des souvenirs pourront évoluer au fil de notre travail.*
+
+## Axe 2 — Premier fragment : ce qu’elle voit chez les étudiants
+
+Elle voit chez les étudiants une estime d’eux-mêmes qu’elle ne retrouve pas en elle. Elle peut leur dire certaines choses, mais elle a tendance à masquer ce qu’elle ressent en évitant le sujet. Elle a honte d’elle-même parce qu’elle se sait loin de ses rêves et de ses ambitions. Elle craint de rester méprisée aux yeux des autres, ou de ne jamais atteindre le statut social qu’elle souhaite.
+
+Elle perçoit chez les jeunes une liberté qu’elle a du mal à exprimer. Même si elle ne porte pas le voile, leur façon de s’habiller et de bouger lui donne l’impression d’un monde différent du sien. Ce regard décrit son ressenti et ses projections ; il ne prétend pas définir ce que les étudiants sont réellement.
+
+*Piste d’écriture : distinguer ce qu’elle observe concrètement chez eux de ce qu’elle imagine ou ressent à leur vue.*
