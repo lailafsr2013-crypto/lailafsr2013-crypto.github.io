@@ -24,6 +24,8 @@ L’idée de départ du « dernier tramway » et des souvenirs qui s’effacent 
 
 Au début de son parcours professionnel, l’héroïne est technicienne et n’a pas encore le baccalauréat. Elle l’obtiendra plus tard, avec une mention et de bonnes notes en langues étrangères, pour pouvoir entrer à la faculté. Nous sautons la préparation de cet examen dans le récit.
 
+Elle travaille au service des ressources humaines, avant que ce service ne devienne une division puis une direction. Cette expérience lui fait connaître de près les rouages et les ruses administratives. Ce savoir concret nourrit son regard sur les démarches et les décisions de l’administration.
+
 Elle veut se faire une place au travail et défendre ce qu’elle ressent comme une discrimination. Lorsque son nom ne figure pas sur les listes de formations réservées aux cadres supérieurs, elle proteste et demande quels sont les critères de sélection. Pourtant, pendant les présentations de ces formations, quand d’autres annoncent leurs diplômes — « bac + 4 », « bac + 5 », « bac + 7 » — elle se sent honteuse et diminuée : elle n’est alors qu’une simple technicienne sans baccalauréat. Cette tension entre sa volonté de revendiquer sa place et son sentiment de ne pas être au niveau fait partie de son cheminement.
 
 Avant son inscription, elle ne distinguait pas clairement la sociologie de la psychologie. Elle lisait quelques articles de sciences humaines et s’intéressait notamment à Pierre Bourdieu. Ces lectures éveillaient chez elle le désir de se comprendre, mais les idées lui semblaient encore superficielles et floues. Les phénomènes sociaux l’intéressaient, mais elle était surtout attirée par l’individu, son monde intérieur et son parcours.
