@@ -34,6 +34,8 @@ Quand elle se trouve avec ce groupe d’étudiants — dans le tram, parfois fac
 
 L’administration commence à lui proposer des postes à responsabilité. Elle-même ne se sent pas encore digne de ces responsabilités et se tourne vers les études académiques. Certains collègues la trouvent dynamique et capable ; elle aime bosser. Il faut préserver cette nuance : son hésitation concerne le fait de se sentir prête à assumer ces responsabilités, non sa capacité de travailler ni son goût du travail.
 
+Point important pour son parcours : il arrive que l’administration refuse à des employés la possibilité de poursuivre leurs études, en avançant que la filière choisie est éloignée des besoins ou des attentes de l’établissement — même lorsque celui-ci n’aurait pas à financer les études. Dans le récit, il faudra préciser si cette situation concerne directement l’héroïne ou si elle relève d’un constat plus général, et présenter le motif comme celui invoqué par l’administration, non comme une vérité neutre.
+
 ### Le parcours d’inscription — vécu rapporté
 
 Sa demande d’inscription en psychologie ne fait pas l’objet d’un refus officiel, mais elle se heurte à des réponses et à des démarches qui la bloquent. Elle se demande : « Est-ce à cause de mon âge ? Parce que je suis fonctionnaire ? Qui décide ? » Elle cherche des réponses auprès du doyen et du vice-doyen ; on lui indique de passer par un tronc commun de philosophie, puis de demander un changement de filière.
