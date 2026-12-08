@@ -30,6 +30,12 @@ Elle veut se faire une place au travail et défendre ce qu’elle ressent comme 
 
 Avant son inscription, elle ne distinguait pas clairement la sociologie de la psychologie. Elle lisait quelques articles de sciences humaines et s’intéressait notamment à Pierre Bourdieu. Ces lectures éveillaient chez elle le désir de se comprendre, mais les idées lui semblaient encore superficielles et floues. Les phénomènes sociaux l’intéressaient, mais elle était surtout attirée par l’individu, son monde intérieur et son parcours.
 
+### Souvenir réel — le débat en cours de français (S2)
+
+À la faculté, en S2, un professeur de français organise un débat sur les cantines et les dortoirs des étudiants au Maroc. Il demande aux employés qui souhaitent poursuivre leurs études s’ils reçoivent une bourse ou une aide. L’héroïne répond qu’ils n’en reçoivent pas : selon son expérience, l’État ne paie rien et leur accorde seulement trois heures par semaine, avec difficulté. Le professeur évoque alors les avantages dont, selon lui, bénéficient les étudiants aux États-Unis : titre de transport, accès à la bibliothèque, petite somme pour acheter des livres et portions généreuses à la cantine.
+
+Cette scène est un souvenir réel rapporté par l’autrice. Les éléments concernant les États-Unis sont présentés comme les propos du professeur, et non comme des faits vérifiés ici. Le ressenti de l’héroïne pendant le débat reste à raconter si elle souhaite l’ajouter.
+
 La présence des étudiants dans le tram est essentielle : leurs livres ouverts, leurs discussions et leurs sacs d’université réveillent son désir d’étudier. Elle les observe, peut-être les imite d’abord, puis cherche sa propre voie. Cette inspiration peut surgir dans la quarantaine. Son rêve pourrait être de devenir psychologue, mais son avenir professionnel reste à décider.
 
 Quand elle se trouve avec ce groupe d’étudiants — dans le tram, parfois face à eux sur les bancs ou en station — elle se laisse emporter en imagination vers l’apprentissage et la réussite. Leur jeunesse, leur fraîcheur et leur mouvement contrastent avec son quotidien professionnel : lassée de ses dossiers et d’un rythme de travail qu’elle ressent comme dépassé et répétitif, elle trouve dans leur présence un nouvel élan. Son estime d’elle-même peut toutefois rester fragile.
