@@ -136,3 +136,15 @@ Dans le tram, elle remarque aussi sur le visage de la plupart des passagers une 
 Quand elle voit des étudiantes appeler leur famille pour qu’on les attende à la descente du tram, elle trouve d’abord cela exagéré et se demande si elles sont trop gâtées. Mais elle n’a jamais demandé à quelqu’un de l’accompagner ainsi. Peut-être a-t-elle, au contraire, été celle qui accompagnait ses frères et sœurs ou les plus jeunes de la famille, alors qu’elle était elle-même jeune.
 
 Cette réaction ouvre des questions, sans leur donner de réponse immédiate : a-t-elle appris à ne pas demander de soutien ? L’héroïne n’arrive pas à tisser facilement des liens affectifs avec les personnes les plus proches d’elle, notamment sa mère. Le comportement qu’elle juge chez ces jeunes filles pourrait-il lui renvoyer quelque chose de son propre vécu ? Ce sont des pistes d’exploration ; nous reviendrons sur ce qu’elle ressent et sur les raisons de cette difficulté, sans tirer de conclusion trop vite.
+
+## Axe 1 — Brouillon du trajet quotidien
+
+*Repères donnés par l’autrice : départ de la station Plateau, à Salé, vers Rabat-Agdal à 8 h ; retour vers 16 h ou 17 h. La station Stade s’appelait auparavant Joulane.*
+
+À huit heures du matin, je prenais le tram à la station Plateau, à Salé, en direction de Rabat-Agdal. À la station Stade — récemment appelée ainsi, autrefois Joulane — je retrouvais les jeunes, leurs sacs à dos et leurs écouteurs. Certains jours, je me retrouvais face à eux. Leur présence m’inspirait la jeunesse, la fraîcheur et le mouvement.
+
+Je partais travailler. J’aimais bosser, mais mes journées étaient souvent occupées par des dossiers et des tâches répétitives. En regardant ces étudiants, je me laissais penser à l’apprentissage et à la réussite. Je ne savais pas encore exactement quelles études choisir. Je savais seulement qu’il me fallait réfléchir à une voie en lien avec mes attributions, mes perspectives professionnelles, les stratégies sociales au Maroc et celles de mon établissement.
+
+À seize ou dix-sept heures, je reprenais le tram pour rentrer. La journée de travail était derrière moi ; les visages fatigués des voyageurs rappelaient que chacun venait d’une journée différente. Et moi, je revenais avec cette question encore ouverte : quelles études pourraient donner une direction à mon désir d’avancer ?
+
+*Brouillon hybride à retravailler : vérifier que les détails de la scène et l’ordre des souvenirs correspondent bien au vécu de l’autrice.*
